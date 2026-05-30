@@ -1,0 +1,145 @@
+/*CSS Variables*/
+:root {
+  --primary: #4f46e5;
+  --secondary: #22c55e;
+  --bg: #f9fafb;
+  --text: #1f2937;
+  --card-bg: #ffffff;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  padding: 20px;
+}
+
+/* Grid*/
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* PSEUDO-ELEMENT ::before */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, var(--primary), var(--secondary));
+  opacity: 0;
+  transition: opacity 0.3s;
+  z-index: 0;
+}
+
+/* PSEUDO-ELEMENT ::after */
+.card::after {
+  content: "✓";
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 18px;
+  color: var(--primary);
+}
+
+.card * {
+  position: relative;
+  z-index: 1;
+}
+
+/* PSEUDO-CLASS :hover */
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card:hover::before {
+  opacity: 0.1;
+}
+
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background-color: var(--secondary);
+}
+
+/* PSEUDO-CLASS :active */
+.btn:active {
+  transform: scale(0.95);
+}
+
+input {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+/* PSEUDO-CLASS :focus */
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Animation */
+.loader {
+  width: 50px;
+  height: 50px;
+  border: 6px solid #e5e7eb;
+  border-top: 6px solid var(--primary);
+  border-radius: 50%;
+  margin: 40px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Media Query */
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

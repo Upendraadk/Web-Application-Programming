@@ -1,0 +1,94 @@
+/* Global styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Navigation Bar using Flexbox */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: darkblue;
+    padding: 10px 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    margin: 20px;
+}
+
+/* Flexbox container */
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: stretch;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* Card design */
+.card {
+    background-color: white;
+    border: 2px solid #ccc;
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+    text-align: center;
+    line-height: 150px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+/* Flex item properties */
+.card1 {
+    flex-grow: 1;
+    flex-basis: 200px;
+}
+
+.card2 {
+    flex-grow: 2;
+    flex-basis: 200px;
+}
+
+.card3 {
+    flex-shrink: 1;
+    flex-basis: 200px;
+}
+
+.card4 {
+    flex-grow: 1;
+    flex-basis: 200px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container {
+        justify-content: center;
+    }
+}

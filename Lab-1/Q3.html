@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question-3</title>
+</head>
+<body>
+    
+    <h4>Create a student registration form using HTML only that collects user information such as full name, email, password, age, gender, course and acceptance of terms and conditions. Use appropriate form elements including text fields, radio buttons, dropdown lists and checkboxes. Apply basic HTML validation using attributes
+    such as required, min, max and pattern.</h4>
+
+    <h1>Student Registration Form</h1>
+    <form>
+        <label for="fullname">Fullname:</label><br>
+        <input type="text" id="fullname" name="fullname" pattern="[A-Za-z\s]{3,50}"  placeholder="Enter your full name" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@234.com" required><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" pattern=".{6,}" placeholder="Enter your password" required><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age" min="15" max="60" required placeholder="age"><br>
+
+        <label>Gender:</label>
+        <label><input type="radio" name="gender" value="male" required>Male</label>
+        <label><input type="radio" name="gender" value="female" >Female</label>
+        <label><input type="radio" name="gender" value="other" >Other</label><br>
+
+        <label for="course">Course:</label><br>
+        <!-- select is used to create a dropdown list. -->
+        <select name="course" id="course" required>
+            <option value="">--Select Course--</option>
+            <option>BE Computer</option>
+            <option>BE Civil</option>
+            <option>BE Electronic</option>
+            <option>BE Electrical</option>
+            <option>BE Mechanical</option>
+            <option>BE Agriculture</option>
+        </select><br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the terms and conditions</label><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+</body>
+</html>

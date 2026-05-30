@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    text-align: center;
+    color: darkblue;
+}
+
+h2{
+    color: darkred;
+}
+
+.para-one{
+    color: #333;
+    background-color: lightblue;
+    font-family: sans-serif;
+    font-size: 18px;
+    padding: 10px;
+    text-align: right;
+    line-height: 1.5;
+}
+
+.para-two{
+    color: black;
+    background-color: lightblue;
+    font-family: sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: bold;
+    text-align: right;
+    padding: 10px;
+}

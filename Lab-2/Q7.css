@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Page background */
+body {
+  background-color: #f1f5f9;
+  padding: 30px;
+}
+
+/* Question text */
+h4 {
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* Form container */
+.form {
+  background-color: #ffffff;
+  width: 380px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Form heading */
+.form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+/* Inputs and select */
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+/* Focus highlight */
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Radio buttons */
+.radio-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+/* Checkbox */
+.checkbox {
+  margin-top: 15px;
+  font-weight: normal;
+}
+
+/* Age warning message */
+.age-warning {
+  display: none;
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 8px;
+  margin-top: 8px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Show warning when age < 16 */
+#age:invalid + .age-warning {
+  display: block;
+}
+
+/* Submit button */
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+  background-color: #16a34a;
+}
+
+/* Focus effect */
+button:focus {
+  outline: none;
+  transform: scale(1.03);
+}

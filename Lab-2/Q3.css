@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Display properties */
+.block {
+    display: block;
+    background-color: lightblue;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.inline {
+    display: inline;
+    background-color: lightgreen;
+    padding: 5px;
+}
+
+.inline-block {
+    display: inline-block;
+    width: 120px;
+    height: 50px;
+    background-color: orange;
+    margin: 10px;
+    text-align: center;
+    line-height: 50px;
+}
+
+.none {
+    display: none;
+}
+
+/* Positioning */
+.static {
+    position: static;
+    background-color: pink;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.relative {
+    position: relative;
+    background-color: lightgray;
+    height: 80px;
+    padding: 10px;
+}
+
+.absolute {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    background-color: red;
+    color: white;
+    padding: 10px;
+}
+
+.fixed {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+    background-color: yellow;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Z-index */
+.z-container {
+    position: relative;
+    height: 150px;
+}
+
+.box1 {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    color: white;
+    z-index: 1;
+    left: 20px;
+}
+
+.box2 {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    color: white;
+    z-index: 2;
+    left: 60px;
+    top: 30px;
+}
+
+/* Overflow */
+.overflow {
+    width: 200px;
+    height: 60px;
+    border: 2px solid black;
+    margin-bottom: 10px;
+}
+
+.hidden {
+    overflow: hidden;
+}
+
+.scroll {
+    overflow: scroll;
+}
+
+.auto {
+    overflow: auto;
+}

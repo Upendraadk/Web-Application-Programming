@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="Q7.css">
+</head>
+<body>
+
+    <h4>Design a student registration form using HTML and CSS that collects user information such as username, email, password, age, gender, course and acceptance of terms and conditions. Use CSS to style the form elements including text fields, radio buttons, dropdown lists and checkboxes to make the form visually appealing and user-friendly. Apply layout techniques such as spacing, alignment, borders, background colors and font styling to organize the form in a structured manner. Ensure that form validation messages and required fields are clearly visible and highlight the input fields when focused. As a challenge, use CSS to display a message box or style the alert area that appears if the user’s age is less than 16 and apply hover or focus effects on the submit button to indicate interactivity.</h4>
+
+  <form class="form">
+    <h2>Student Registration Form</h2>
+
+    <label>Username *</label>
+    <input type="text" required placeholder="Enter username">
+
+    <label>Email *</label>
+    <input type="email" required placeholder="Enter email">
+
+    <label>Password *</label>
+    <input type="password" required placeholder="Enter password">
+
+    <label>Age *</label>
+    <input type="number" id="age" min="16" required placeholder="Enter age">
+
+    
+    <div class="age-warning">
+      ⚠ Age must be 16 or above.
+    </div>
+
+    <label>Gender *</label>
+    <div class="radio-group">
+      <label><input type="radio" name="gender" required> Male</label>
+      <label><input type="radio" name="gender"> Female</label>
+      <label><input type="radio" name="gender"> Other</label>
+    </div>
+
+    <label>Course *</label>
+    <select required>
+      <option value="">Select course</option>
+      <option>Computer Engineering</option>
+      <option>Civil Engineering</option>
+      <option>Mechanical Engineering</option>
+    </select>
+
+    <label class="checkbox">
+      <input type="checkbox" required>
+      I accept the terms and conditions *
+    </label>
+
+    <button type="submit">Register</button>
+  </form>
+
+</body>
+</html>
